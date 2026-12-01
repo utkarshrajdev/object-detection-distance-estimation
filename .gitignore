@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+runs/
+datasets/
+weights/
+*.pt
+*.onnx
+!assets/*.jpg
+results/*.mp4
+.DS_Store
+!models/*.pt
+!models/*.onnx

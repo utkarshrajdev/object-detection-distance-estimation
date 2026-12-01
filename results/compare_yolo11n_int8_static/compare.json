@@ -1,0 +1,288 @@
+{
+ "before": "weights/yolo11n.onnx",
+ "after": "weights/yolo11n_int8_static.onnx",
+ "images": {
+  "cones_barriers.jpg": {
+   "before": [
+    {
+     "class": "train",
+     "label": "train",
+     "score": 0.3515,
+     "box_xyxy": [
+      140.8,
+      269.0,
+      607.4,
+      348.3
+     ],
+     "distance": null
+    }
+   ],
+   "after": [
+    {
+     "class": "train",
+     "label": "train",
+     "score": 0.3633,
+     "box_xyxy": [
+      147.3,
+      267.4,
+      604.6,
+      350.5
+     ],
+     "distance": null
+    }
+   ]
+  },
+  "cones_roadside.jpg": {
+   "before": [],
+   "after": []
+  },
+  "dashcam_stop_sign.jpg": {
+   "before": [
+    {
+     "class": "stop_sign",
+     "label": "Stop Sign, 7.5m",
+     "score": 0.889,
+     "box_xyxy": [
+      856.8,
+      438.0,
+      946.1,
+      535.8
+     ],
+     "distance": {
+      "distance_m": 7.526,
+      "depth_m": 7.236,
+      "lateral_m": 2.07,
+      "sigma_m": 0.689,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 7.005,
+        "sigma_m": 0.853
+       },
+       "width": {
+        "depth_m": 7.67,
+        "sigma_m": 1.17
+       }
+      }
+     }
+    },
+    {
+     "class": "car",
+     "label": "car",
+     "score": 0.776,
+     "box_xyxy": [
+      550.2,
+      574.4,
+      653.5,
+      662.9
+     ],
+     "distance": null
+    },
+    {
+     "class": "truck",
+     "label": "truck",
+     "score": 0.3179,
+     "box_xyxy": [
+      140.5,
+      552.9,
+      275.6,
+      613.8
+     ],
+     "distance": null
+    }
+   ],
+   "after": [
+    {
+     "class": "stop_sign",
+     "label": "Stop Sign, 7.6m",
+     "score": 0.8315,
+     "box_xyxy": [
+      858.2,
+      439.1,
+      945.9,
+      535.9
+     ],
+     "distance": {
+      "distance_m": 7.628,
+      "depth_m": 7.332,
+      "lateral_m": 2.102,
+      "sigma_m": 0.699,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 7.081,
+        "sigma_m": 0.862
+       },
+       "width": {
+        "depth_m": 7.812,
+        "sigma_m": 1.193
+       }
+      }
+     }
+    },
+    {
+     "class": "car",
+     "label": "car",
+     "score": 0.7535,
+     "box_xyxy": [
+      548.5,
+      573.7,
+      654.8,
+      662.0
+     ],
+     "distance": null
+    },
+    {
+     "class": "truck",
+     "label": "truck",
+     "score": 0.3456,
+     "box_xyxy": [
+      141.6,
+      552.7,
+      278.6,
+      613.7
+     ],
+     "distance": null
+    }
+   ]
+  },
+  "stop_sign_intersection.jpg": {
+   "before": [
+    {
+     "class": "stop_sign",
+     "label": "Stop Sign, 7.1m",
+     "score": 0.8802,
+     "box_xyxy": [
+      1036.0,
+      360.0,
+      1163.4,
+      481.8
+     ],
+     "distance": {
+      "distance_m": 7.08,
+      "depth_m": 6.325,
+      "lateral_m": 3.181,
+      "sigma_m": 0.606,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 7.504,
+        "sigma_m": 0.909
+       },
+       "width": {
+        "depth_m": 5.379,
+        "sigma_m": 0.814
+       }
+      }
+     }
+    },
+    {
+     "class": "person",
+     "label": "person",
+     "score": 0.5454,
+     "box_xyxy": [
+      207.7,
+      577.3,
+      236.1,
+      644.6
+     ],
+     "distance": null
+    },
+    {
+     "class": "person",
+     "label": "person",
+     "score": 0.4637,
+     "box_xyxy": [
+      154.4,
+      578.0,
+      171.5,
+      632.7
+     ],
+     "distance": null
+    },
+    {
+     "class": "person",
+     "label": "person",
+     "score": 0.442,
+     "box_xyxy": [
+      189.1,
+      574.5,
+      211.0,
+      632.9
+     ],
+     "distance": null
+    }
+   ],
+   "after": [
+    {
+     "class": "stop_sign",
+     "label": "Stop Sign, 7.0m",
+     "score": 0.8315,
+     "box_xyxy": [
+      1036.1,
+      359.7,
+      1164.0,
+      482.4
+     ],
+     "distance": {
+      "distance_m": 7.044,
+      "depth_m": 6.292,
+      "lateral_m": 3.167,
+      "sigma_m": 0.603,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 7.453,
+        "sigma_m": 0.903
+       },
+       "width": {
+        "depth_m": 5.356,
+        "sigma_m": 0.81
+       }
+      }
+     }
+    },
+    {
+     "class": "person",
+     "label": "person",
+     "score": 0.5304,
+     "box_xyxy": [
+      154.4,
+      576.6,
+      172.1,
+      633.7
+     ],
+     "distance": null
+    },
+    {
+     "class": "person",
+     "label": "person",
+     "score": 0.5304,
+     "box_xyxy": [
+      188.5,
+      574.6,
+      211.5,
+      633.8
+     ],
+     "distance": null
+    },
+    {
+     "class": "person",
+     "label": "person",
+     "score": 0.5,
+     "box_xyxy": [
+      209.1,
+      579.1,
+      236.7,
+      644.5
+     ],
+     "distance": null
+    }
+   ]
+  }
+ }
+}

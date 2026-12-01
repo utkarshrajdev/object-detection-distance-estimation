@@ -1,0 +1,32 @@
+# Navigation-relevant classes and their real-world size priors.
+#
+# Order defines the class index used for training (cone=0, barrier=1, stop_sign=2).
+# height_m / width_m : nominal physical size, used by the pinhole size cue.
+# size_rel_std      : relative spread of that size across real instances.
+# on_ground         : object touches the ground -> ground-plane cue is valid.
+# aliases           : model / dataset label names that map to this class.
+
+classes:
+  cone:
+    display: Cone
+    height_m: 0.70               # standard 28" road cone (small cones are 0.30-0.45 m)
+    width_m: 0.36                # base width
+    size_rel_std: 0.25
+    on_ground: true
+    aliases: [cone, traffic cone, traffic_cone, movable_object.trafficcone]
+
+  barrier:
+    display: Barrier
+    height_m: 1.00               # barricade / jersey barrier height (0.8-1.1 m)
+    width_m: null                # length varies too much to be a useful prior
+    size_rel_std: 0.20
+    on_ground: true
+    aliases: [barrier, barricade, jersey barrier, movable_object.barrier]
+
+  stop_sign:
+    display: Stop Sign
+    height_m: 0.75               # 750 mm (30") octagon, the common standard
+    width_m: 0.75
+    size_rel_std: 0.12
+    on_ground: false             # pole-mounted: box bottom is NOT on the ground
+    aliases: [stop sign, stop_sign, stopsign]

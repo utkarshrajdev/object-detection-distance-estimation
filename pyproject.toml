@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robonav"
+version = "0.1.0"
+description = "Object detection + geometric distance estimation for robot navigation, with edge optimization"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "opencv-python",
+  "pyyaml",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+ml = ["torch", "torchvision", "ultralytics>=8.1", "onnx", "onnxruntime", "onnxslim"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["robonav*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

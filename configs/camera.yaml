@@ -1,0 +1,26 @@
+# Camera model used for geometric distance estimation.
+#
+# Intrinsics are given for the reference resolution below and are rescaled
+# automatically when frames of a different size are processed.
+# Replace these with your own calibration (scripts/calibrate_camera.py).
+#
+# Defaults approximate a BDD100K-style dash camera (1280x720, ~70 deg HFOV).
+
+image_size: [1280, 720]          # [width, height] the intrinsics refer to
+
+intrinsics:
+  fx: 914.0                      # focal length in pixels  (= (W/2) / tan(HFOV/2))
+  fy: 914.0
+  cx: 640.0                      # principal point
+  cy: 360.0
+  # Alternatively drop fx/fy/cx/cy and give a field of view:
+  # hfov_deg: 70.0
+
+mount:
+  height_m: 1.25                 # optical centre height above the ground plane
+  pitch_deg: 0.0                 # positive = camera tilted down
+
+# Measurement noise used to weight the different distance cues.
+noise:
+  box_px: 2.0                    # 1-sigma bounding-box edge localisation error (pixels)
+  pitch_deg: 1.0                 # 1-sigma uncertainty of the mount pitch (vehicle pitching)

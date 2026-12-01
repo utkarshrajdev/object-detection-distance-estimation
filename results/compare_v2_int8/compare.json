@@ -1,0 +1,904 @@
+{
+ "before": "weights/nav_yolo11n.onnx",
+ "after": "weights/nav_yolo11n_int8_static.onnx",
+ "images": {
+  "cones_barriers.jpg": {
+   "before": [
+    {
+     "class": "cone",
+     "label": "Cone, 7.3m",
+     "score": 0.5217,
+     "box_xyxy": [
+      468.0,
+      399.1,
+      519.7,
+      506.9
+     ],
+     "distance": {
+      "distance_m": 7.305,
+      "depth_m": 7.214,
+      "lateral_m": -1.153,
+      "sigma_m": 1.422,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 8.03,
+        "sigma_m": 2.013
+       },
+       "width": {
+        "depth_m": 6.359,
+        "sigma_m": 2.011
+       },
+       "ground": {
+        "depth_m": 77.515,
+        "sigma_m": 84.278
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 9.5m",
+     "score": 0.7749,
+     "box_xyxy": [
+      253.1,
+      432.0,
+      297.1,
+      517.9
+     ],
+     "distance": {
+      "distance_m": 9.47,
+      "depth_m": 8.795,
+      "lateral_m": -3.512,
+      "sigma_m": 1.729,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 10.069,
+        "sigma_m": 2.528
+       },
+       "width": {
+        "depth_m": 7.481,
+        "sigma_m": 2.376
+       },
+       "ground": {
+        "depth_m": 49.998,
+        "sigma_m": 35.076
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 10.5m",
+     "score": 0.5626,
+     "box_xyxy": [
+      825.9,
+      418.3,
+      864.6,
+      486.5
+     ],
+     "distance": {
+      "distance_m": 10.526,
+      "depth_m": 10.27,
+      "lateral_m": 2.307,
+      "sigma_m": 2.07,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 12.698,
+        "sigma_m": 3.196
+       },
+       "width": {
+        "depth_m": 8.516,
+        "sigma_m": 2.718
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 10.7m",
+     "score": 0.3994,
+     "box_xyxy": [
+      751.8,
+      417.1,
+      786.5,
+      491.2
+     ],
+     "distance": {
+      "distance_m": 10.72,
+      "depth_m": 10.615,
+      "lateral_m": 1.5,
+      "sigma_m": 2.112,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 11.685,
+        "sigma_m": 2.938
+       },
+       "width": {
+        "depth_m": 9.471,
+        "sigma_m": 3.037
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 10.9m",
+     "score": 0.4446,
+     "box_xyxy": [
+      648.7,
+      427.5,
+      683.4,
+      498.0
+     ],
+     "distance": {
+      "distance_m": 10.874,
+      "depth_m": 10.87,
+      "lateral_m": 0.31,
+      "sigma_m": 2.168,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 12.275,
+        "sigma_m": 3.088
+       },
+       "width": {
+        "depth_m": 9.49,
+        "sigma_m": 3.043
+       },
+       "ground": {
+        "depth_m": 140.138,
+        "sigma_m": 275.404
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 12.2m",
+     "score": 0.5765,
+     "box_xyxy": [
+      940.7,
+      416.7,
+      973.9,
+      481.4
+     ],
+     "distance": {
+      "distance_m": 12.211,
+      "depth_m": 11.536,
+      "lateral_m": 4.004,
+      "sigma_m": 2.313,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 13.366,
+        "sigma_m": 3.367
+       },
+       "width": {
+        "depth_m": 9.901,
+        "sigma_m": 3.182
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 12.6m",
+     "score": 0.3653,
+     "box_xyxy": [
+      1038.0,
+      416.1,
+      1072.5,
+      477.3
+     ],
+     "distance": {
+      "distance_m": 12.636,
+      "depth_m": 11.504,
+      "lateral_m": 5.227,
+      "sigma_m": 2.324,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 14.137,
+        "sigma_m": 3.564
+       },
+       "width": {
+        "depth_m": 9.556,
+        "sigma_m": 3.066
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 13.7m",
+     "score": 0.7235,
+     "box_xyxy": [
+      0.3,
+      448.6,
+      48.2,
+      528.5
+     ],
+     "distance": {
+      "distance_m": 13.672,
+      "depth_m": 11.339,
+      "lateral_m": -7.639,
+      "sigma_m": 2.696,
+      "method": "height+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 10.834,
+        "sigma_m": 2.722
+       },
+       "ground": {
+        "depth_m": 37.278,
+        "sigma_m": 19.509
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 15.9m",
+     "score": 0.603,
+     "box_xyxy": [
+      1196.4,
+      404.2,
+      1225.1,
+      459.1
+     ],
+     "distance": {
+      "distance_m": 15.906,
+      "depth_m": 13.492,
+      "lateral_m": 8.425,
+      "sigma_m": 2.723,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 15.77,
+        "sigma_m": 3.984
+       },
+       "width": {
+        "depth_m": 11.495,
+        "sigma_m": 3.73
+       }
+      }
+     }
+    }
+   ],
+   "after": [
+    {
+     "class": "cone",
+     "label": "Cone, 7.2m",
+     "score": 0.5501,
+     "box_xyxy": [
+      466.4,
+      399.4,
+      520.0,
+      506.9
+     ],
+     "distance": {
+      "distance_m": 7.163,
+      "depth_m": 7.073,
+      "lateral_m": -1.136,
+      "sigma_m": 1.398,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 8.052,
+        "sigma_m": 2.018
+       },
+       "width": {
+        "depth_m": 6.133,
+        "sigma_m": 1.938
+       },
+       "ground": {
+        "depth_m": 77.778,
+        "sigma_m": 84.85
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 9.3m",
+     "score": 0.7513,
+     "box_xyxy": [
+      252.6,
+      431.6,
+      297.3,
+      518.4
+     ],
+     "distance": {
+      "distance_m": 9.347,
+      "depth_m": 8.68,
+      "lateral_m": -3.467,
+      "sigma_m": 1.706,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 9.971,
+        "sigma_m": 2.503
+       },
+       "width": {
+        "depth_m": 7.363,
+        "sigma_m": 2.338
+       },
+       "ground": {
+        "depth_m": 49.273,
+        "sigma_m": 34.066
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 10.1m",
+     "score": 0.5501,
+     "box_xyxy": [
+      825.2,
+      419.0,
+      865.9,
+      487.9
+     ],
+     "distance": {
+      "distance_m": 10.121,
+      "depth_m": 9.875,
+      "lateral_m": 2.22,
+      "sigma_m": 1.997,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 12.564,
+        "sigma_m": 3.162
+       },
+       "width": {
+        "depth_m": 8.09,
+        "sigma_m": 2.576
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 10.3m",
+     "score": 0.2679,
+     "box_xyxy": [
+      750.7,
+      415.6,
+      787.1,
+      492.7
+     ],
+     "distance": {
+      "distance_m": 10.265,
+      "depth_m": 10.165,
+      "lateral_m": 1.434,
+      "sigma_m": 2.02,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 11.217,
+        "sigma_m": 2.819
+       },
+       "width": {
+        "depth_m": 9.052,
+        "sigma_m": 2.896
+       },
+       "ground": {
+        "depth_m": 270.588,
+        "sigma_m": 1026.715
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 12.0m",
+     "score": 0.5501,
+     "box_xyxy": [
+      939.6,
+      417.3,
+      973.7,
+      482.2
+     ],
+     "distance": {
+      "distance_m": 12.007,
+      "depth_m": 11.345,
+      "lateral_m": 3.93,
+      "sigma_m": 2.277,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 13.323,
+        "sigma_m": 3.356
+       },
+       "width": {
+        "depth_m": 9.658,
+        "sigma_m": 3.1
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 13.4m",
+     "score": 0.669,
+     "box_xyxy": [
+      0.0,
+      447.8,
+      48.0,
+      529.4
+     ],
+     "distance": {
+      "distance_m": 13.413,
+      "depth_m": 11.123,
+      "lateral_m": -7.496,
+      "sigma_m": 2.638,
+      "method": "height+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 10.607,
+        "sigma_m": 2.665
+       },
+       "ground": {
+        "depth_m": 36.492,
+        "sigma_m": 18.695
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 16.0m",
+     "score": 0.6231,
+     "box_xyxy": [
+      1196.5,
+      404.5,
+      1225.0,
+      459.2
+     ],
+     "distance": {
+      "distance_m": 15.982,
+      "depth_m": 13.556,
+      "lateral_m": 8.465,
+      "sigma_m": 2.736,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 15.844,
+        "sigma_m": 4.003
+       },
+       "width": {
+        "depth_m": 11.55,
+        "sigma_m": 3.749
+       }
+      }
+     }
+    }
+   ]
+  },
+  "cones_roadside.jpg": {
+   "before": [
+    {
+     "class": "cone",
+     "label": "Cone, 3.8m",
+     "score": 0.9306,
+     "box_xyxy": [
+      155.1,
+      435.0,
+      276.8,
+      637.9
+     ],
+     "distance": {
+      "distance_m": 3.782,
+      "depth_m": 3.506,
+      "lateral_m": -1.419,
+      "sigma_m": 0.196,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 3.0,
+        "sigma_m": 0.75
+       },
+       "width": {
+        "depth_m": 2.162,
+        "sigma_m": 0.677
+       },
+       "ground": {
+        "depth_m": 3.679,
+        "sigma_m": 0.213
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 4.5m",
+     "score": 0.8718,
+     "box_xyxy": [
+      355.8,
+      409.3,
+      447.1,
+      573.2
+     ],
+     "distance": {
+      "distance_m": 4.463,
+      "depth_m": 4.412,
+      "lateral_m": -0.667,
+      "sigma_m": 0.297,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 3.715,
+        "sigma_m": 0.93
+       },
+       "width": {
+        "depth_m": 2.884,
+        "sigma_m": 0.905
+       },
+       "ground": {
+        "depth_m": 4.712,
+        "sigma_m": 0.335
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 5.4m",
+     "score": 0.8787,
+     "box_xyxy": [
+      507.5,
+      390.2,
+      581.5,
+      523.2
+     ],
+     "distance": {
+      "distance_m": 5.421,
+      "depth_m": 5.416,
+      "lateral_m": 0.241,
+      "sigma_m": 0.443,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 4.576,
+        "sigma_m": 1.146
+       },
+       "width": {
+        "depth_m": 3.56,
+        "sigma_m": 1.119
+       },
+       "ground": {
+        "depth_m": 6.016,
+        "sigma_m": 0.532
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 6.8m",
+     "score": 0.7725,
+     "box_xyxy": [
+      654.0,
+      373.6,
+      708.4,
+      486.6
+     ],
+     "distance": {
+      "distance_m": 6.763,
+      "depth_m": 6.589,
+      "lateral_m": 1.525,
+      "sigma_m": 0.639,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 5.389,
+        "sigma_m": 1.351
+       },
+       "width": {
+        "depth_m": 4.837,
+        "sigma_m": 1.528
+       },
+       "ground": {
+        "depth_m": 7.544,
+        "sigma_m": 0.823
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 13.6m",
+     "score": 0.4675,
+     "box_xyxy": [
+      472.2,
+      307.9,
+      494.2,
+      348.4
+     ],
+     "distance": {
+      "distance_m": 13.572,
+      "depth_m": 13.561,
+      "lateral_m": -0.535,
+      "sigma_m": 2.759,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 15.039,
+        "sigma_m": 3.833
+       },
+       "width": {
+        "depth_m": 11.959,
+        "sigma_m": 3.976
+       },
+       "ground": {
+        "depth_m": 184.67,
+        "sigma_m": 480.309
+       }
+      }
+     }
+    }
+   ],
+   "after": [
+    {
+     "class": "cone",
+     "label": "Cone, 3.8m",
+     "score": 0.7321,
+     "box_xyxy": [
+      155.5,
+      432.1,
+      278.1,
+      635.2
+     ],
+     "distance": {
+      "distance_m": 3.803,
+      "depth_m": 3.526,
+      "lateral_m": -1.424,
+      "sigma_m": 0.198,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 2.997,
+        "sigma_m": 0.75
+       },
+       "width": {
+        "depth_m": 2.146,
+        "sigma_m": 0.672
+       },
+       "ground": {
+        "depth_m": 3.713,
+        "sigma_m": 0.216
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 4.4m",
+     "score": 0.8593,
+     "box_xyxy": [
+      354.5,
+      409.3,
+      447.4,
+      574.3
+     ],
+     "distance": {
+      "distance_m": 4.434,
+      "depth_m": 4.383,
+      "lateral_m": -0.666,
+      "sigma_m": 0.294,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 3.689,
+        "sigma_m": 0.923
+       },
+       "width": {
+        "depth_m": 2.833,
+        "sigma_m": 0.889
+       },
+       "ground": {
+        "depth_m": 4.689,
+        "sigma_m": 0.332
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 5.5m",
+     "score": 0.871,
+     "box_xyxy": [
+      507.7,
+      390.1,
+      580.2,
+      522.7
+     ],
+     "distance": {
+      "distance_m": 5.454,
+      "depth_m": 5.449,
+      "lateral_m": 0.238,
+      "sigma_m": 0.446,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 4.589,
+        "sigma_m": 1.149
+       },
+       "width": {
+        "depth_m": 3.635,
+        "sigma_m": 1.143
+       },
+       "ground": {
+        "depth_m": 6.03,
+        "sigma_m": 0.534
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 6.6m",
+     "score": 0.7513,
+     "box_xyxy": [
+      651.3,
+      372.6,
+      710.9,
+      487.4
+     ],
+     "distance": {
+      "distance_m": 6.576,
+      "depth_m": 6.407,
+      "lateral_m": 1.482,
+      "sigma_m": 0.621,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 5.303,
+        "sigma_m": 1.329
+       },
+       "width": {
+        "depth_m": 4.419,
+        "sigma_m": 1.393
+       },
+       "ground": {
+        "depth_m": 7.501,
+        "sigma_m": 0.814
+       }
+      }
+     }
+    },
+    {
+     "class": "cone",
+     "label": "Cone, 13.9m",
+     "score": 0.4749,
+     "box_xyxy": [
+      472.1,
+      308.7,
+      493.8,
+      347.9
+     ],
+     "distance": {
+      "distance_m": 13.888,
+      "depth_m": 13.877,
+      "lateral_m": -0.551,
+      "sigma_m": 2.831,
+      "method": "height+width+ground",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 15.552,
+        "sigma_m": 3.968
+       },
+       "width": {
+        "depth_m": 12.131,
+        "sigma_m": 4.04
+       },
+       "ground": {
+        "depth_m": 202.113,
+        "sigma_m": 575.322
+       }
+      }
+     }
+    }
+   ]
+  },
+  "dashcam_stop_sign.jpg": {
+   "before": [],
+   "after": []
+  },
+  "stop_sign_intersection.jpg": {
+   "before": [
+    {
+     "class": "stop_sign",
+     "label": "Stop Sign, 6.9m",
+     "score": 0.7751,
+     "box_xyxy": [
+      1035.3,
+      361.5,
+      1165.3,
+      486.5
+     ],
+     "distance": {
+      "distance_m": 6.928,
+      "depth_m": 6.188,
+      "lateral_m": 3.116,
+      "sigma_m": 0.593,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 7.314,
+        "sigma_m": 0.886
+       },
+       "width": {
+        "depth_m": 5.274,
+        "sigma_m": 0.798
+       }
+      }
+     }
+    }
+   ],
+   "after": [
+    {
+     "class": "stop_sign",
+     "label": "Stop Sign, 7.0m",
+     "score": 0.8033,
+     "box_xyxy": [
+      1036.8,
+      359.4,
+      1163.5,
+      487.2
+     ],
+     "distance": {
+      "distance_m": 6.978,
+      "depth_m": 6.233,
+      "lateral_m": 3.138,
+      "sigma_m": 0.595,
+      "method": "height+width",
+      "truncated": false,
+      "cues": {
+       "height": {
+        "depth_m": 7.151,
+        "sigma_m": 0.865
+       },
+       "width": {
+        "depth_m": 5.411,
+        "sigma_m": 0.819
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

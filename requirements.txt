@@ -1,0 +1,11 @@
+numpy
+opencv-python
+pyyaml
+tqdm
+torch
+torchvision
+ultralytics>=8.1
+onnx
+onnxruntime
+onnxslim
+pytest
